@@ -35,7 +35,14 @@ The first version is built and tested on Somalia, chosen for its rich public dat
 ## Notebooks
 
 - `notebooks/01-setup.ipynb` - smoke test that confirms your environment works
-- `notebooks/02-rag.ipynb` - a minimal RAG baseline you can adapt to your own data
+- `notebooks/02-rag.ipynb` - week-1 RAG baseline (`search` → `build_prompt` → `llm` → `rag`)
+- `notebooks/03-agents.ipynb` - week-3 tool-calling agent over the same reports
+
+## Package layout
+
+- `src/food_security_agent/tools.py` - `ReportTools` (`list_reports`, `search_reports`, `get_report`)
+- `src/food_security_agent/agent.py` - PydanticAI agent factory + tool-call callback
+- `homework/week3-agents/answers.md` - homework Q1–Q3 notes for submission
 
 ## Data
 
