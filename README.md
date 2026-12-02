@@ -42,7 +42,14 @@ The first version is built and tested on Somalia, chosen for its rich public dat
 
 - `src/food_security_agent/tools.py` - `ReportTools` (`list_reports`, `search_reports`, `get_report`)
 - `src/food_security_agent/agent.py` - PydanticAI agent factory + tool-call callback
-- `homework/week3-agents/answers.md` - homework Q1–Q3 notes for submission
+- `tests/` - pytest + LLM judge tests for the agent
+- `homework/week3-agents/answers.md` - week-3 homework notes
+- `homework/week4-testing/answers.md` - week-4 testing homework (scenarios + criteria)
+
+```bash
+uv sync --group dev
+uv run pytest tests/ -s
+```
 
 ## Data
 
