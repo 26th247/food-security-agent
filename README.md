@@ -32,6 +32,10 @@ The first version is built and tested on Somalia, chosen for its rich public dat
 
        uv run jupyter notebook
 
+6. Or open the Streamlit chat UI:
+
+       uv run streamlit run app.py
+
 ## Notebooks
 
 - `notebooks/01-setup.ipynb` - smoke test that confirms your environment works
@@ -42,6 +46,7 @@ The first version is built and tested on Somalia, chosen for its rich public dat
 
 - `src/food_security_agent/tools.py` - `ReportTools` (`list_reports`, `search_reports`, `get_report`)
 - `src/food_security_agent/agent.py` - PydanticAI agent factory + tool-call callback
+- `app.py` - Streamlit chat UI (tool activity + streamed answers)
 - `tests/` - pytest + LLM judge tests for the agent
 - `homework/week3-agents/answers.md` - week-3 homework notes
 - `homework/week4-testing/answers.md` - week-4 testing homework (scenarios + criteria)
@@ -49,6 +54,7 @@ The first version is built and tested on Somalia, chosen for its rich public dat
 ```bash
 uv sync --group dev
 uv run pytest tests/ -s
+uv run streamlit run app.py
 ```
 
 ## Data
