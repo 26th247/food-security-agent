@@ -7,6 +7,7 @@ and docstrings become the tool schema for PydanticAI.
 
 from __future__ import annotations
 
+import logging
 import pickle
 import re
 from pathlib import Path
@@ -14,6 +15,13 @@ from typing import Any
 
 from minsearch import Index
 from pypdf import PdfReader
+
+logging.getLogger("pypdf").setLevel(logging.ERROR)
+
+# Best configuration from evals/evaluate_retrieval.py: 100% evidence hit@5,
+# MRR 0.90 on 24 retrieval questions.
+CHUNK_SIZE = 3000
+CHUNK_STEP = 1500
 
 REPORTS: dict[str, dict[str, str]] = {
     "ipc_somalia_post_deyr_2025_findings_feb2026.pdf": {
@@ -98,7 +106,11 @@ def detect_region(text: str) -> str | None:
     return None
 
 
-def sliding_window(text: str, size: int = 1500, step: int = 750) -> list[str]:
+def sliding_window(
+    text: str,
+    size: int = CHUNK_SIZE,
+    step: int = CHUNK_STEP,
+) -> list[str]:
     chunks: list[str] = []
     start = 0
     text_length = len(text)
@@ -126,7 +138,9 @@ def load_documents(data_dir: Path) -> tuple[list[dict[str, Any]], dict[str, str]
         full_text = extract_text(path)
         file_index[filename] = full_text
 
-        for chunk_id, chunk_text in enumerate(sliding_window(full_text)):
+        for chunk_id, chunk_text in enumerate(
+            sliding_window(full_text, size=CHUNK_SIZE, step=CHUNK_STEP)
+        ):
             documents.append(
                 {
                     "filename": filename,
@@ -236,7 +250,7 @@ def create_report_tools(data_dir: Path | str, *, use_cache: bool = True) -> Repo
     """Build ReportTools from the local data directory, with optional cache."""
     data_dir = Path(data_dir)
     cache_dir = data_dir.parent / ".cache"
-    cache_file = cache_dir / "report_tools.pkl"
+    cache_file = cache_dir / f"report_tools_{CHUNK_SIZE}_{CHUNK_STEP}.pkl"
 
     if use_cache and cache_file.exists():
         with cache_file.open("rb") as f:

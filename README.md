@@ -102,6 +102,7 @@ uv run pytest tests/test_judge.py -n 4 -s
 - `tests/test_agent.py` - smoke run, tool order, source citations
 - `tests/test_judge.py` - LLM judges for citations, causal discipline, off-topic handling
 - `tests/test_evals.py` - offline checks for evaluation metrics and prompts
+- `tests/test_retrieval.py` - offline checks for retrieval metrics
 - `tests/test_synthetic.py` - offline checks for synthetic generation and judges
 - `tests/test_trace_replay.py` - OTel to PydanticAI round trip, snapshot merging, token summing
 - `tests/cost_tracker.py` - token usage and estimated cost after each session
@@ -118,6 +119,29 @@ uv run pytest tests/test_evals.py tests/test_trace_replay.py tests/test_syntheti
 `trace_replay/` downloads agent traces from Logfire and rebuilds PydanticAI `AgentRunResult` objects for evaluation. Add `LOGFIRE_READ_TOKEN` to `.env` (project settings -> Read tokens), then run `notebooks/05-trace-replay.ipynb`. It saves `data/logs.bin`, which is gitignored.
 
 The replay handles grouped session traces, cumulative message snapshots, aggregated token usage, and agent filters when a test trace also contains an LLM judge.
+
+## Retrieval evaluation
+
+The knowledge base uses minsearch over the report text. Chunk size was chosen by evaluation, not by guesswork.
+
+`evals/retrieval_questions.csv` has 24 questions. Each row lists the relevant report filenames and a phrase the retrieved chunk must contain. Two metrics are reported:
+
+- Report hit@5: did the top 5 include a relevant report?
+- Evidence hit@5 and MRR: did a relevant chunk actually contain the answer phrase, and at what rank?
+
+```bash
+uv run python evals/evaluate_retrieval.py
+```
+
+| Chunk size / overlap | Chunks | Report hit@5 | Evidence hit@5 | Evidence MRR |
+| --- | ---: | ---: | ---: | ---: |
+| 1000 / 500 | 766 | 1.00 | 0.96 | 0.74 |
+| 1500 / 750 | 509 | 1.00 | 1.00 | 0.82 |
+| 3000 / 1500 | 253 | 1.00 | 1.00 | 0.90 |
+
+Report-level retrieval was saturated for every config, so evidence-level retrieval decided it. The project uses **3000 characters with 1500 overlap**, set in `src/food_security_agent/tools.py`. The cache file is versioned by chunk size so an old index is never reused.
+
+The 24 questions and per-question results are in `evals/retrieval_questions.csv`, `evals/retrieval_results.csv`, and `evals/retrieval_results_summary.csv`.
 
 ## Evaluations
 
@@ -181,6 +205,7 @@ Common commands are wrapped in the Makefile:
 make install        # uv sync --group dev
 make test           # full pytest suite (paid API calls)
 make test-offline   # offline tests only
+make retrieval      # retrieval evaluation (chunk sizes)
 make app            # Streamlit app on localhost
 make label          # labeling app
 make evals          # run the 27 manual questions

@@ -1,4 +1,4 @@
-.PHONY: install test test-offline app label evals evals-judge quality synthetic synthetic-judge explore
+.PHONY: install test test-offline retrieval app label evals evals-judge quality synthetic synthetic-judge explore
 
 DATA ?= evals/evals_run_2026-12-06_results.json
 SYNTHETIC_DATA ?= evals/evals_run_2026-12-06_synthetic.json
@@ -10,7 +10,10 @@ test:
 	uv run pytest
 
 test-offline:
-	uv run pytest tests/test_evals.py tests/test_trace_replay.py tests/test_synthetic.py -q
+	uv run pytest tests/test_evals.py tests/test_retrieval.py tests/test_trace_replay.py tests/test_synthetic.py -q
+
+retrieval:
+	uv run python evals/evaluate_retrieval.py
 
 app:
 	uv run streamlit run app.py --server.address 127.0.0.1
