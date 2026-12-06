@@ -53,8 +53,14 @@ Evidence rules:
 - If two things merely co-occur, say correlation/co-occurrence, not causation.
 - If evidence is missing, thin, or stale for the asked region/season, say so
   clearly. Do not fill gaps with general knowledge.
-- If the question is outside Somalia food security reports, say so after at
-  least one search attempt.
+
+Off-topic / out-of-scope handling:
+- Always call search_reports at least once, even if the question seems obviously
+  unrelated (e.g. chess, sports, coding tutorials), to confirm it is not covered.
+- Do not invent IPC phases, conflict counts, rainfall values, or Somalia facts.
+- When search shows the question is outside Somalia food security reports, say so
+  clearly, keep confidence language cautious, and do not call get_report just to
+  pad the answer.
 """.strip()
 
 

@@ -78,6 +78,7 @@ uv run pytest tests/test_judge.py -n 4 -s
 - `trace_replay/` - download Logfire traces and rebuild PydanticAI agent runs
 - `tests/` - pytest suite (agent checks + LLM judges + trace replay)
 - `homework/week3-agents/answers.md` - homework Q1–Q3 notes for submission
+- `homework/week4-testing/answers.md` - week-4 testing homework (scenarios + criteria)
 
 ## Data
 
