@@ -5,22 +5,33 @@ description = "An agent that helps analysts explain why food insecurity is chang
 readme = "README.md"
 requires-python = ">=3.13"
 dependencies = [
+    "logfire>=6.0.1",
     "minsearch>=0.2.0",
     "nest-asyncio>=1.6.0",
     "openai>=3.16.2",
-    "pydantic-ai>=1.0.0",
+    "pydantic-ai>=2.49.0",
     "pypdf>=6.20.1",
     "python-dotenv>=1.2.3",
+    "streamlit>=1.68.0",
 ]
 
 [dependency-groups]
 dev = [
     "jupyter>=1.1.1",
+    "pytest>=9.2.0",
+    "pytest-asyncio>=1.5.0",
+    "pytest-xdist>=3.8.0",
 ]
 
 [build-system]
 requires = ["hatchling"]
 build-backend = "hatchling.build"
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+# One event loop per module so the module-scoped agent stays on it.
+asyncio_default_fixture_loop_scope = "module"
+asyncio_default_test_loop_scope = "module"
 
 [tool.hatch.build.targets.wheel]
 packages = ["src/food_security_agent"]

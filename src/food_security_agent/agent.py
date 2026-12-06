@@ -3,11 +3,21 @@
 from __future__ import annotations
 
 from dataclasses import dataclass
+from pathlib import Path
 
+import logfire
+from dotenv import load_dotenv
 from pydantic_ai import Agent
 from pydantic_ai.messages import FunctionToolCallEvent
 
 from food_security_agent.tools import ReportTools
+
+# Repo-root .env even when the kernel cwd is notebooks/.
+load_dotenv(Path(__file__).resolve().parents[2] / ".env")
+
+# send_to_logfire keeps notebooks and tests working without a token.
+logfire.configure(send_to_logfire="if-token-present")
+logfire.instrument_pydantic_ai()
 
 DEFAULT_INSTRUCTIONS = """
 You are a food security analyst assistant for Somalia.
@@ -36,6 +46,8 @@ Workflow:
 
 Evidence rules:
 - Cite source title and publication_date for every factual claim.
+- End each driver or bullet with its source title and publication_date. Do not
+  rely on one citation at the end of the whole answer.
 - Only state a cause (conflict, drought, poor rainfall, flooding, funding cuts,
   displacement, prices) if a retrieved passage explicitly states that cause.
 - If two things merely co-occur, say correlation/co-occurrence, not causation.
