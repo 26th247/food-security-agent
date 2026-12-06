@@ -195,7 +195,7 @@ uv run streamlit run evals/explore_synthetic.py
 - `evals/run_judges_synthetic.py` - saves `_synthetic_judged.json`
 - `evals/explore_synthetic.py` - Streamlit explorer with judge filters
 
-Current counts: correctness 128 good / 49 bad, instruction 156 / 21, trajectory 170 / 7. These judges are exploratory and not aligned with human labels yet.
+Current counts: correctness 128 good / 49 bad, instruction 156 / 21, trajectory 170 / 7. These judges are exploratory and not aligned with human labels yet. The counts were measured with the earlier 1500/750 index; rerun after the 3000/1500 retrieval change for a like-for-like comparison.
 
 ## Makefile
 
