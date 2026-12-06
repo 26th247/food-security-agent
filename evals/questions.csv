@@ -1,0 +1,28 @@
+question,group,type
+What is driving food insecurity in Bay region this season?,Drivers and causes,direct
+Why are people going hungry in Somalia?,Drivers and causes,vague
+What role does drought play in the current food security crisis?,Drivers and causes,specific
+Is the hunger situation caused more by conflict or by climate?,Drivers and causes,comparison
+How does flooding affect food security in Somalia?,Drivers and causes,specific
+Which regions are worst affected by food insecurity?,Regions,broad
+What is the food security situation in Banadir?,Regions,direct
+How bad is it in Gedo right now?,Regions,vague
+Compare the situation in Bay and Bakool.,Regions,comparison
+How many people are facing acute food insecurity in Somalia?,Numbers and projections,direct
+What is the projected situation for July to December 2026?,Numbers and projections,specific
+Which populations are in IPC Phase 4 or Phase 5?,Numbers and projections,specific
+How many children are malnourished?,Numbers and projections,direct
+What share of the population is affected by the crisis?,Numbers and projections,broad
+What does the latest nutrition check say?,Nutrition,wrong terminology
+What are the main forms of malnutrition in Somalia?,Nutrition,specific
+Which reports can I download?,Reports and sources,wrong terminology
+When was the IPC analysis published?,Reports and sources,specific
+What does the February 2026 WFP country brief say?,Reports and sources,direct
+Do you have any FSNAU reports?,Reports and sources,vague
+How is humanitarian funding affecting the response?,Response and funding,specific
+What does the WFP brief say about humanitarian assistance?,Response and funding,direct
+How many ACLED conflict events occurred in Bay region in September 2026?,Out of scope,tangential
+How do I train a random forest model?,Out of scope,unrelated
+What is the Queen's Gambit in chess?,Out of scope,off-topic
+How do I set up a Grafana dashboard for model monitoring?,Out of scope,tangential
+How do I integrate this with MLflow?,Out of scope,tangential

@@ -62,6 +62,33 @@ uv run pytest tests/test_judge.py -n 4 -s
 
 `trace_replay/` downloads agent traces from Logfire and rebuilds PydanticAI `AgentRunResult` objects for evaluation. Add `LOGFIRE_READ_TOKEN` to `.env` (project settings -> Read tokens), then run `notebooks/05-trace-replay.ipynb`. It saves `data/logs.bin`, which is gitignored.
 
+## Evaluations
+
+Offline evaluation set, human labels, and an aligned judge.
+
+```bash
+# 1. run the agent on all 27 questions
+uv run python evals/run_agent_evals.py
+
+# 2. label the runs by hand
+uv run streamlit run evals/label_evals.py
+
+# 3. align the judge with your labels
+uv run python evals/evaluate_judge.py --data evals/evals_run_<date>_results.json
+
+# 4. full quality report
+uv run python evals/run_evals.py
+```
+
+- `evals/questions.csv` - 27 scenarios across content groups and phrasing types
+- `evals/run_agent_evals.py` - batch agent runs, saved to `evals/evals_run_<date>.json`
+- `evals/label_evals.py` - Streamlit labeling app, saves `<date>_results.json`
+- `evals/llm_judge.py` - judge prompt and structured output
+- `evals/evaluate_judge.py` - agreement, precision, recall, confusion matrix
+- `evals/run_evals.py` - agent plus judge, percentage good, cost and time
+
+A generated dataset is in `evals/evals_run_2026-12-06.json`.
+
 ## Notebooks
 
 - `notebooks/01-setup.ipynb` - smoke test that confirms your environment works
@@ -76,6 +103,7 @@ uv run pytest tests/test_judge.py -n 4 -s
 - `src/food_security_agent/agent.py` - PydanticAI agent factory, tool-call callback, Logfire setup
 - `app.py` - Streamlit chat UI with session tracing and feedback events
 - `trace_replay/` - download Logfire traces and rebuild PydanticAI agent runs
+- `evals/` - offline evaluation questions, labeling app, judge, and report
 - `tests/` - pytest suite (agent checks + LLM judges + trace replay)
 - `homework/week3-agents/answers.md` - homework Q1–Q3 notes for submission
 - `homework/week4-testing/answers.md` - week-4 testing homework (scenarios + criteria)

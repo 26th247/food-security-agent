@@ -1,0 +1,614 @@
+[
+  {
+    "input": {
+      "question": "What is driving food insecurity in Bay region this season?",
+      "group": "Drivers and causes",
+      "type": "direct"
+    },
+    "response": "Food insecurity in the Bay region for the October\u2013December 2026 period is primarily driven by a combination of flooding, conflict, poor rainfall, and high food prices.\n\n1. **Flooding**: The impact of anticipated El Ni\u00f1o-related flooding is significant. The flooding is projected to displace many people in Bay, worsening food insecurity. Specifically, close to 26,000 people among the internally displaced persons (IDPs) in Baidoa are at risk of facing starvation and may experience a Catastrophic situation (IPC Phase 5) if conditions deteriorate as expected (Somalia IPC Acute Food Insecurity and Acute Malnutrition Analysis, July-December 2026, 2026-09-23).\n\n2. **Conflict and Insecurity**: Ongoing conflict and insecurity remain serious challenges, hindering market functionality, access to livelihoods, and humanitarian assistance (Somalia IPC Acute Food Insecurity and Malnutrition Snapshot, July-December 2026, 2026-09-23).\n\n3. **Poor Rainfall**: The previous Gu season's rainfall was erratic and below average, especially impacting agropastoral areas. The lingering effects of earlier droughts continue to affect milk availability and access in pastoral areas (Somalia IPC Acute Food Insecurity and Malnutrition Snapshot, July-December 2026, 2026-09-23).\n\n4. **High Food Prices**: Despite a generally above-average harvest, food prices remain elevated across the region. It is expected that local and imported food prices will stay above average through the remainder of the year (Somalia IPC Acute Food Insecurity and Malnutrition Snapshot, July-December 2026, 2026-09-23).\n\nThese factors collectively increase the vulnerability of the population in the Bay region, particularly among IDPs in Baidoa, leading to a heightened risk of severe food insecurity.",
+    "tools": [
+      {
+        "name": "search_reports",
+        "args": "{\"query\":\"Bay region food insecurity drivers October 2023\",\"num_results\":5}"
+      }
+    ],
+    "cost": 0.0008170499999999999,
+    "usage": {
+      "input_tokens": 3807,
+      "output_tokens": 410
+    },
+    "time_seconds": 7.5
+  },
+  {
+    "input": {
+      "question": "Why are people going hungry in Somalia?",
+      "group": "Drivers and causes",
+      "type": "vague"
+    },
+    "response": "Food insecurity in Somalia has intensified due to a combination of several critical factors:\n\n1. **Climatic Shocks**: Erratic rainfall patterns and previous droughts have severely impacted agricultural production. In particular, high levels of food insecurity are driven by these climatic shocks, exacerbated by the anticipated severe flooding associated with El Ni\u00f1o. As of the second half of 2026, the food security situation is marked by high demands with a risk of famine (IPC Acute Food Insecurity and Malnutrition Snapshot, July-December 2026, 2026-09-23).\n\n2. **Displacement**: A significant number of people, approximately 728,800, have been displaced within Somalia due to various factors, primarily drought (76% of displacements), followed by conflict (20%). These displacements lead to higher vulnerability among Internally Displaced Persons (IDPs), who face pronounced food access challenges compared to other demographics. IDPs have an acute food insecurity rate where 50% are classified within crisis or worse categories (Somalia IPC Acute Food Insecurity and Acute Malnutrition Analysis, July-December 2026, 2026-09-23).\n\n3. **High Food Prices**: Economic pressures are another contributing factor. The Cost of the Minimum Expenditure Basket (CMEB) is reported to be 23% above the five-year average, reducing purchasing power especially among poorer and displaced populations. High food prices directly correlate with decreased food access, compounding the existing vulnerabilities of households (Somalia IPC Acute Food Insecurity and Acute Malnutrition Analysis, July-December 2026, 2026-09-23).\n\n4. **Declining Humanitarian Assistance**: Humanitarian funding and response efforts have diminished since January 2026, even as the number of people in need has increased. In the July to September period, only 8% of those in need were expected to receive adequate assistance, further aggravating the food insecurity situation (Somalia IPC Acute Food Insecurity and Malnutrition Snapshot, July-December 2026, 2026-09-23).\n\n5. **Regional Disparities**: Food security varies greatly across different regions in Somalia, with central and southern areas experiencing much higher levels of food insecurity compared to northern regions. For instance, while Waqooyi Galbeed has a significantly higher percentage of households experiencing no hunger (87%) compared to areas like Middle Shabelle and Bakool, where crisis levels reach up to 34% (Somalia Comprehensive Food Security and Vulnerability Analysis (CFSVA) 2026, 2026).\n\nOverall, the interplay of these factors creates a bleak food security landscape in Somalia, characterized by high vulnerability and acute needs among the population.",
+    "tools": [
+      {
+        "name": "list_reports",
+        "args": "{}"
+      },
+      {
+        "name": "search_reports",
+        "args": "{\"query\":\"Somalia food insecurity causes\",\"num_results\":5}"
+      },
+      {
+        "name": "search_reports",
+        "args": "{\"query\":\"Somalia hunger 2026\",\"num_results\":5}"
+      }
+    ],
+    "cost": 0.00147675,
+    "usage": {
+      "input_tokens": 7321,
+      "output_tokens": 631
+    },
+    "time_seconds": 9.83
+  },
+  {
+    "input": {
+      "question": "What role does drought play in the current food security crisis?",
+      "group": "Drivers and causes",
+      "type": "specific"
+    },
+    "response": "Drought plays a significant role in the current food security crisis in Somalia, affecting both displacement dynamics and food access.\n\n1. **Displacement Due to Drought**: Drought is identified as a primary driver of displacement in Somalia, accounting for approximately 46% of displacement events. This phenomenon is especially pronounced among Internally Displaced Persons (IDPs) and affects rural populations significantly. Regions such as Bay, Bakool, Lower Shabelle, and Banadir report drought as the dominant displacement factor. In urban areas, drought-related displacement is also considerable, impacting livelihoods and contributing to insecurity ([Somalia CFSVA 2026](https://www.un.org/en/food-systems-summit-2021/solutions/item/4265-somalia-comprehensive-food-security-and-vulnerability-analysis-cfsva-2026)).\n\n2. **Impact on Food Security**: Many households' livelihoods are severely compromised due to recurrent droughts, leading to food insecurity. The analysis indicates that displacement caused by climatic conditions (mainly drought) correlates with increased vulnerability among affected populations. For instance, 53% of IDP households fall below the food minimum expenditure threshold, indicating significant challenges in accessing sufficient food ([Somalia CFSVA 2026](https://www.un.org/en/food-systems-summit-2021/solutions/item/4265-somalia-comprehensive-food-security-and-vulnerability-analysis-cfsva-2026)).\n\n3. **Economic Constraints**: Drought impacts agricultural productivity, which, combined with market dependence, further limits food access. The report highlights that households increasingly rely on markets for food, which exposes them to price volatility, especially for staples such as cereals. This reliance constrains their ability to maintain not only calorie intake but also a diverse and nutritious diet ([Somalia CFSVA 2026](https://www.un.org/en/food-systems-summit-2021/solutions/item/4265-somalia-comprehensive-food-security-and-vulnerability-analysis-cfsva-2026)).\n\nIn summary, drought exacerbates food insecurity in Somalia through displacement, economic pressures, and disruptions to livelihoods, highlighting the critical need for comprehensive humanitarian responses and interventions to build resilience against such climatic shocks.",
+    "tools": [
+      {
+        "name": "search_reports",
+        "args": "{\"query\":\"Somalia drought food security crisis\",\"num_results\":8}"
+      },
+      {
+        "name": "get_report",
+        "args": "{\"filename\":\"fsnau_cfsva_2026.pdf\"}"
+      }
+    ],
+    "cost": 0.00214575,
+    "usage": {
+      "input_tokens": 12281,
+      "output_tokens": 506
+    },
+    "time_seconds": 7.5
+  },
+  {
+    "input": {
+      "question": "Is the hunger situation caused more by conflict or by climate?",
+      "group": "Drivers and causes",
+      "type": "comparison"
+    },
+    "response": "The hunger situation in Somalia is significantly influenced by both conflict and climate factors, making it complex to attribute the worsening conditions to one cause over another.\n\n### Conflict and Insecurity\n- **Displacement and Market Disruption**: Ongoing conflict and insecurity are expected to persist, leading to heightened displacement of communities. This displacement disrupts local markets, limits access to livelihoods and farmlands, and impedes humanitarian assistance efforts. Specifically, the increasing inter-clan resource-based conflict is a notable driver of heightened food insecurity (IPC Acute Food Insecurity Report, April-June 2025).\n  \n- **Impact on Humanitarian Assistance**: The ongoing violence complicates the ability to deliver aid, which further exacerbates food insecurity. An estimate indicates that around 4.6 million people are projected to face high levels of acute food insecurity between April and June 2025 as a direct consequence of such disruptions (IPC Acute Food Insecurity Report, April-June 2025).\n\n### Climate Factors\n- **Erratic Rainfall and Drought**: Climate conditions, particularly erratic rainfall patterns and recurrent droughts, are major contributors to food insecurity. For instance, a below-average Gu (April-June) rainfall is expected in 2025, which could worsen drought conditions and increase population displacement (WFP Country Brief, November 2025).\n\n- **Flooding Risks**: Localized flooding during critical agricultural seasons due to poor infrastructure and climate shocks adds further strain to food production. This correlates with projected increases in food prices and a deterioration in food security (IPC Acute Food Insecurity Report, April-June 2025).\n\n### Conclusion\nBoth conflict and climate play essential roles in exacerbating food insecurity in Somalia. The interplay of these factors leads to multifaceted challenges. Displacement due to conflict severely limits access to food and resources, while adverse climate conditions directly impact agricultural productivity and food prices. The current situation calls for a comprehensive response addressing both the immediate needs for security and the longer-term issues posed by climate variability (WFP Country Brief, November 2025; IPC Acute Food Insecurity Report, April-June 2025).",
+    "tools": [
+      {
+        "name": "list_reports",
+        "args": "{}"
+      },
+      {
+        "name": "search_reports",
+        "args": "{\"query\":\"Somalia conflict drivers 2025\",\"num_results\":5}"
+      },
+      {
+        "name": "search_reports",
+        "args": "{\"query\":\"Somalia climate impact hunger 2025\",\"num_results\":5}"
+      }
+    ],
+    "cost": 0.0014387999999999998,
+    "usage": {
+      "input_tokens": 7540,
+      "output_tokens": 513
+    },
+    "time_seconds": 9.78
+  },
+  {
+    "input": {
+      "question": "How does flooding affect food security in Somalia?",
+      "group": "Drivers and causes",
+      "type": "specific"
+    },
+    "response": "Flooding significantly affects food security in Somalia through various pathways:\n\n1. **Disruption of Agricultural Activities**: Flooding can lead to the inundation of croplands, which disrupts planting and harvesting cycles, reducing agricultural productivity. This can exacerbate food shortages, particularly in rural areas heavily dependent on crop production for their livelihoods. The conditions caused by flooding can severely impact food availability and access for vulnerable populations (Somalia Comprehensive Food Security and Vulnerability Analysis (CFSVA) 2026).\n\n2. **Damage to Infrastructure**: Flooding often damages essential infrastructure, including roads, markets, and storage facilities. This disrupts supply chains, leading to increased transportation costs and reduced market access for both consumers and producers. Consequently, this can adversely affect food prices and overall food affordability for households relying on markets for food resources (Somalia CFSVA 2026).\n\n3. **Increased Risk of Displacement**: Floods frequently lead to the displacement of communities, particularly in areas most susceptible to extreme weather events. Displacement not only undermines people's ability to cultivate food but also forces them into precarious living conditions where access to food and resources becomes even more limited (Somalia CFSVA 2026).\n\n4. **Heightened Vulnerability of Internally Displaced Persons (IDPs)**: Many IDPs already face food insecurity due to structural poverty and lack of access to basic services. Flooding exacerbates their situation, leading to higher levels of acute food insecurity among displaced populations compared to rural and urban households (Somalia CFSVA 2026).\n\nIn summary, flooding serves as a critical driver of food insecurity in Somalia, negatively impacting agricultural output, infrastructure, and the livelihoods of vulnerable populations. Each of these factors plays a role in decreasing food access and availability, further compounding the challenges faced by affected communities.",
+    "tools": [
+      {
+        "name": "search_reports",
+        "args": "{\"query\":\"Somalia flooding food security\",\"num_results\":8}"
+      }
+    ],
+    "cost": 0.0009380999999999999,
+    "usage": {
+      "input_tokens": 4666,
+      "output_tokens": 397
+    },
+    "time_seconds": 5.38
+  },
+  {
+    "input": {
+      "question": "Which regions are worst affected by food insecurity?",
+      "group": "Regions",
+      "type": "broad"
+    },
+    "response": "The regions worst affected by food insecurity in Somalia are as follows:\n\n1. **Middle Shabelle**: Recorded the weakest conditions with only 6% classified as food secure and 56% food insecure as of 2026 (FSNAU Comprehensive Food Security and Vulnerability Analysis, 2026).\n\n2. **Bakool**: Reports indicate that 51% of the population is food insecure (FSNAU CFSVA, 2026).\n\n3. **Galgaduud**: Approximately 46% of households face food insecurity (FSNAU CFSVA, 2026).\n\n4. **Baidoa (Bay Region)**: Among internally displaced persons (IDPs) in this area, 5% are projected to be in a state of Catastrophe (IPC AFI Phase 5) during the October-December 2026 period, due to worsening conditions including potential flooding and increased food prices (IPC Acute Food Insecurity and Malnutrition Analysis, July-December 2026).\n\n5. **Coastal Deeh and East Golis**: These areas, along with other northern regions, are characterized by below-average to poor pasture and water availability, contributing to heightened food insecurity (IPC Acute Food Insecurity and Malnutrition Analysis, July-December 2026).\n\n6. **Hiraan and Gedo**: Although these regions maintain average to good pasture and water resources, localized deficits have been reported, affecting food security (IPC Acute Food Insecurity and Malnutrition Analysis, July-December 2026).\n\nThese trends reflect a combination of ongoing conflict, adverse climatic conditions, and structural vulnerabilities impacting food availability and access across different regions.",
+    "tools": [
+      {
+        "name": "list_reports",
+        "args": "{}"
+      },
+      {
+        "name": "search_reports",
+        "args": "{\"query\":\"worst affected regions food insecurity\",\"num_results\":5}"
+      },
+      {
+        "name": "search_reports",
+        "args": "{\"query\":\"food insecure regions Somalia 2026\",\"num_results\":5}"
+      }
+    ],
+    "cost": 0.00133005,
+    "usage": {
+      "input_tokens": 7203,
+      "output_tokens": 416
+    },
+    "time_seconds": 7.85
+  },
+  {
+    "input": {
+      "question": "What is the food security situation in Banadir?",
+      "group": "Regions",
+      "type": "direct"
+    },
+    "response": "The food security situation in Banadir is reflective of broader regional conditions and demonstrates significant variability across residential categories.\n\n1. **General Food Security Levels**: Nationally, 31% of households are classified as food secure. However, within urban environments like Banadir, food security tends to be better, with urban households exhibiting the strongest outcomes\u201443% classified as food secure. In contrast, rural households report weaker conditions, where only 22% are food secure (FSNAU, CFSVA 2026).\n\n2. **Displacement Impact**: Displaced populations face particularly harsh conditions, with only 9% of internally displaced persons (IDPs) classified as food secure and 50% experiencing crisis conditions or worse (FSNAU, CFSVA 2026). This indicates that food insecurity is highly pronounced among IDPs living in urban settings like those in Banadir.\n\n3. **Coping Mechanisms**: Many households are maintaining food consumption under fragile conditions, reflecting reliance on coping strategies due to structural poverty, recurrent climatic shocks, and limited access to basic services (FSNAU, CFSVA 2026).\n\n4. **Vulnerability Factors**: The vulnerability of households is associated with factors such as income opportunities and access to markets and services. These issues are particularly significant in Banadir, where displacement and urbanization lead to overlapping vulnerabilities (FSNAU, CFSVA 2026).\n\nOverall, while urban populations in Banadir may report better outcomes than rural counterparts, the severe conditions facing IDPs highlight critical concerns regarding food security in this region.",
+    "tools": [
+      {
+        "name": "search_reports",
+        "args": "{\"query\":\"Banadir food security\",\"num_results\":8}"
+      }
+    ],
+    "cost": 0.0009007500000000001,
+    "usage": {
+      "input_tokens": 4629,
+      "output_tokens": 344
+    },
+    "time_seconds": 4.91
+  },
+  {
+    "input": {
+      "question": "How bad is it in Gedo right now?",
+      "group": "Regions",
+      "type": "vague"
+    },
+    "response": "In Gedo, the current food security situation is relatively better compared to other regions in Somalia, but challenges persist. According to the **\"Somalia Comprehensive Food Security and Vulnerability Analysis (CFSVA) 2026\"**, Gedo reports a food security rate where approximately **42%** of the population is classified as food secure. However, this indicates that a significant proportion, about **58%**, experiences varying levels of food insecurity (source: Somalia CFSVA 2026).\n\nFurthermore, the findings highlight that displaced populations and those in rural areas continue to experience higher levels of food insecurity. While Gedo has a stronger food security profile relative to many other regions, national surveys underline that food insecurity remains concentrated in central and southern Somalia, reflecting persistent structural vulnerabilities (source: Somalia CFSVA 2026).\n\nFor the overall assessment, Gedo is doing comparatively well, but food insecurity issues are still relevant, particularly for certain demographics such as the displaced and rural populations (source: Somalia CFSVA 2026).",
+    "tools": [
+      {
+        "name": "search_reports",
+        "args": "{\"query\":\"Gedo food security\",\"num_results\":8}"
+      }
+    ],
+    "cost": 0.0008341500000000001,
+    "usage": {
+      "input_tokens": 4629,
+      "output_tokens": 233
+    },
+    "time_seconds": 4.51
+  },
+  {
+    "input": {
+      "question": "Compare the situation in Bay and Bakool.",
+      "group": "Regions",
+      "type": "comparison"
+    },
+    "response": "### Comparison of Food Security in Bay and Bakool Regions \n\n#### Bay Region\n1. **Food Insecurity Levels**: The Bay region reports a food insecurity rate of 51%, indicating a substantial part of the population is facing challenges in accessing sufficient food (Somalia Comprehensive Food Security and Vulnerability Analysis (CFSVA) 2026).\n\n2. **Market Access**: The Bay region has the lowest level of market access challenges compared to other regions, with only 6.6% of households reporting difficulties. This suggests that, despite high food insecurity, market functionality is relatively stable, potentially allowing better access to food for some households (CFSVA 2026).\n\n3. **Economic and Livelihood Context**: Although there are challenges, the presence of better market access can positively influence household purchasing power, which is essential for improving food security amongst those who are able to engage in the market (CFSVA 2026).\n\n#### Bakool Region\n1. **Food Insecurity Levels**: Bakool also has a significant food insecurity level of 51%, similar to Bay. This indicates that residents face comparable difficulties in meeting their food needs (CFSVA 2026).\n\n2. **Market Access**: Market access in Bakool is more challenging, ranking among the regions with higher access issues. This means households may experience greater difficulties in obtaining food, likely affected by transport barriers, price instability, and weaker trader networks (CFSVA 2026).\n\n3. **Economic and Livelihood Context**: Due to higher market access challenges, Bakool may experience higher food prices and less availability of diverse foods. This can lead to increased reliance on external food assistance, which is critical for alleviating food insecurity in the region (CFSVA 2026).\n\n### Summary\n- Both **Bay** and **Bakool** regions experience **similar levels of food insecurity** at **51%**, but the **causes** and **context differ.\n- **Bay** benefits from **better market access**, which may mitigate the impacts of food insecurity for economically active households.\n- **Bakool**, facing **higher market access challenges**, is more vulnerable to food scarcity and, therefore, may rely more heavily on assistance to meet food needs.\n\nThis comparison highlights the importance of **market access** and local economic conditions in understanding the food security landscape in these regions.",
+    "tools": [
+      {
+        "name": "search_reports",
+        "args": "{\"query\":\"Bay food security 2023\",\"num_results\":5}"
+      },
+      {
+        "name": "search_reports",
+        "args": "{\"query\":\"Bakool food security 2023\",\"num_results\":5}"
+      },
+      {
+        "name": "search_reports",
+        "args": "{\"query\":\"Bay region food security challenges 2023\",\"num_results\":5}"
+      },
+      {
+        "name": "search_reports",
+        "args": "{\"query\":\"Bakool region food security challenges 2023\",\"num_results\":5}"
+      }
+    ],
+    "cost": 0.0027721499999999997,
+    "usage": {
+      "input_tokens": 16017,
+      "output_tokens": 616
+    },
+    "time_seconds": 9.44
+  },
+  {
+    "input": {
+      "question": "How many people are facing acute food insecurity in Somalia?",
+      "group": "Numbers and projections",
+      "type": "direct"
+    },
+    "response": "As of the analysis conducted between July and September 2026, approximately **5.1 million people** (26% of the analyzed population) are facing acute food insecurity in Somalia. This includes nearly **1.4 million people** (7% of the analyzed population) classified in IPC Phase 4 (Emergency), indicating critical levels of acute food insecurity characterized by large food gaps and high levels of acute malnutrition. This situation reflects a **50% increase** compared to the same time the previous year, marking a significant deterioration amid declining humanitarian response capacity and funding ([Somalia IPC Acute Food Insecurity and Acute Malnutrition Analysis, July-December 2026](ipc_somalia_jul_dec2026_report.pdf), published on 2026-09-23).",
+    "tools": [
+      {
+        "name": "list_reports",
+        "args": "{}"
+      },
+      {
+        "name": "search_reports",
+        "args": "{\"query\":\"acute food insecurity Somalia\",\"num_results\":5}"
+      }
+    ],
+    "cost": 0.0009390000000000001,
+    "usage": {
+      "input_tokens": 5492,
+      "output_tokens": 192
+    },
+    "time_seconds": 4.88
+  },
+  {
+    "input": {
+      "question": "What is the projected situation for July to December 2026?",
+      "group": "Numbers and projections",
+      "type": "specific"
+    },
+    "response": "The projected food insecurity situation in Somalia for July to December 2026 indicates significant concerns. Here are the key details:\n\n1. **Acute Food Insecurity**:\n   - An estimated 5.1 million people (26% of the analysed population) are projected to experience Crisis or worse levels of acute food insecurity (IPC Phase 3 or above) between July and September 2026. This includes nearly 1.4 million people in IPC Phase 4 (Emergency) with critical food gaps and high malnutrition levels (source: Somalia IPC Acute Food Insecurity and Acute Malnutrition Analysis - July-December 2026, published on 23 September 2026).\n\n2. **Key Drivers**:\n   - **Poor Rainfall**: Erratic and below-average rainfall during the April to June 2026 Gu season has negatively impacted agropastoral areas, particularly in the northwest and central/southern regions. The lingering effects of recent droughts exacerbated this situation (source: Somalia IPC Acute Food Insecurity and Acute Malnutrition Analysis - July-December 2026, published on 23 September 2026).\n   - **High Food Prices**: Despite an above-average harvest in July 2026, food prices are anticipated to remain high across many regions. Local and imported food prices are expected to stay above average, affecting access for vulnerable populations (source: Somalia IPC Acute Food Insecurity and Acute Malnutrition Analysis - July-December 2026, published on 23 September 2026).\n   - **Conflict and Insecurity**: Ongoing conflict in central and southern Somalia, along with localized tensions in the north, is likely to disrupt market access, displace populations, and hinder livelihood opportunities (source: Somalia IPC Acute Food Insecurity and Acute Malnutrition Analysis - July-December 2026, published on 23 September 2026).\n   - **Flooding**: It is projected that flooding could displace approximately 198,000 individuals between July and September 2026, compounding existing vulnerabilities due to drought and conflict (source: Somalia IPC Acute Food Insecurity and Acute Malnutrition Analysis - July-December 2026, published on 23 September 2026).\n\nThe situation points toward a severe risk of famine, driven by a combination of environmental, economic, and social factors, making continued humanitarian assistance critical.",
+    "tools": [
+      {
+        "name": "list_reports",
+        "args": "{}"
+      },
+      {
+        "name": "search_reports",
+        "args": "{\"query\":\"Somalia IPC Acute Food Insecurity and Acute Malnutrition Analysis, July-December 2026\",\"num_results\":5}"
+      }
+    ],
+    "cost": 0.00114855,
+    "usage": {
+      "input_tokens": 5541,
+      "output_tokens": 529
+    },
+    "time_seconds": 8.1
+  },
+  {
+    "input": {
+      "question": "Which populations are in IPC Phase 4 or Phase 5?",
+      "group": "Numbers and projections",
+      "type": "specific"
+    },
+    "response": "Populations in Somalia facing IPC Phase 4 (Critical) and Phase 5 (Extreme Critical) levels of food insecurity are as follows:\n\n1. **Beletweyne IDP Population**:\n   - Projected to deteriorate to IPC AMN Phase 5 (Extreme Critical) during the upcoming assessment period (October-December 2026) (Somalia IPC Acute Food Insecurity and Acute Malnutrition Analysis, July-December 2026, 2026-09-23).\n\n2. **Baidoa IDPs**:\n   - Anticipated to be classified as IPC AMN Phase 4 (Critical), with pockets of the population also at risk of reaching IPC AMN Phase 5 (Extreme Critical) (Somalia IPC Acute Food Insecurity and Acute Malnutrition Analysis, July-December 2026, 2026-09-23).\n\n3. **Other IDP Areas**:\n   - Internally Displaced Persons (IDPs) in other locations such as Mogadishu, Galkacyo, Garoowe, and Bossaso are classified in IPC AMN Phase 4 (Critical) (Somalia IPC Acute Food Insecurity and Acute Malnutrition Analysis, July-December 2026, 2026-09-23).\n\n4. **Total Projections**:\n   - In total, approximately 25,760 people among Baidoa IDPs are expected to experience IPC AFI Phase 5 (Famine) under a worst-case scenario if conditions worsen, which could lead to increased mortality and severe malnutrition rates (Somalia IPC Acute Food Insecurity and Acute Malnutrition Analysis, July-December 2026, 2026-09-23).\n\nThis assessment highlights significant vulnerabilities among IDP populations in various regions, necessitating urgent humanitarian interventions to avert further deterioration.",
+    "tools": [
+      {
+        "name": "list_reports",
+        "args": "{}"
+      },
+      {
+        "name": "search_reports",
+        "args": "{\"query\":\"Somalia IPC Phase 4 Phase 5\",\"num_results\":5}"
+      },
+      {
+        "name": "search_reports",
+        "args": "{\"query\":\"Somalia famine populations IPC Phase 4 Phase 5\",\"num_results\":5}"
+      }
+    ],
+    "cost": 0.00146085,
+    "usage": {
+      "input_tokens": 7919,
+      "output_tokens": 455
+    },
+    "time_seconds": 7.42
+  },
+  {
+    "input": {
+      "question": "How many children are malnourished?",
+      "group": "Numbers and projections",
+      "type": "direct"
+    },
+    "response": "As of the projection for July 2026 to June 2027, approximately **1.92 million children** aged 6-59 months in Somalia are expected to suffer from acute malnutrition. This figure includes about **433,000 children** who are likely to be severely malnourished (IPC Acute Food Insecurity and Acute Malnutrition Analysis, July-December 2026, September 2026). \n\nIn the first half of 2026 alone, there were **233,000 cases of severely acutely malnourished children** admitted for treatment, alongside **412,000 cases of mildly malnourished children** (IPC Acute Food Insecurity and Acute Malnutrition Analysis, July-December 2026, September 2026).\n\nThe rising numbers are attributed to various factors, including continued dry conditions, conflict, and limited healthcare access that have all contributed to the deterioration of nutritional status among young children (IPC Acute Food Insecurity and Acute Malnutrition Analysis, July-December 2026, September 2026).",
+    "tools": [
+      {
+        "name": "list_reports",
+        "args": "{}"
+      },
+      {
+        "name": "search_reports",
+        "args": "{\"query\":\"malnutrition children\",\"num_results\":5}"
+      }
+    ],
+    "cost": 0.0009846,
+    "usage": {
+      "input_tokens": 5580,
+      "output_tokens": 246
+    },
+    "time_seconds": 5.47
+  },
+  {
+    "input": {
+      "question": "What share of the population is affected by the crisis?",
+      "group": "Numbers and projections",
+      "type": "broad"
+    },
+    "response": "As of the latest assessment, a significant portion of the Somali population is affected by food insecurity:\n\n- **Overall Food Insecurity**: 21% of households are classified within crisis conditions, with 5% categorized as emergency and 3% as catastrophe (FSNAU Comprehensive Food Security and Vulnerability Analysis 2026).\n\n- **Displaced Populations**: Among internally displaced persons (IDPs), about 50% face crisis or worse conditions, highlighting their heightened vulnerability (FSNAU CFSVA 2026).\n\n- **Rural vs. Urban Disparities**: Rural households exhibit elevated crisis conditions at 31%, compared to 22% among urban households, indicating disparities in food access based on residency (FSNAU CFSVA 2026).\n\nThese statistics underscore the ongoing crisis and the varying degrees of impact across different demographic groups in Somalia.",
+    "tools": [
+      {
+        "name": "list_reports",
+        "args": "{}"
+      },
+      {
+        "name": "search_reports",
+        "args": "{\"query\":\"population affected by food crisis Somalia 2026\"}"
+      }
+    ],
+    "cost": 0.0010887,
+    "usage": {
+      "input_tokens": 6410,
+      "output_tokens": 212
+    },
+    "time_seconds": 5.96
+  },
+  {
+    "input": {
+      "question": "What does the latest nutrition check say?",
+      "group": "Nutrition",
+      "type": "wrong terminology"
+    },
+    "response": "The latest nutrition check in Somalia is summarized in the \"Somalia 2026 Post Gu Key Nutrition Results Summary,\" published on September 23, 2026. Here are key findings from that report:\n\n1. **Global Acute Malnutrition (GAM) and Severe Acute Malnutrition (SAM) Rates**:\n   - **Guban Pastoral**: GAM at 11% and SAM at 2.6%.\n   - **Northwest Agropastoral**: GAM at 12% and SAM at 2.0%.\n   - **Burao IDPs (Togdheer)**: GAM at 12.4% and SAM at 2.3%.\n   - **Mogadishu IDPs (Banadir)**: GAM at 15.9% and SAM at 2.6%.\n   - **Dolow IDPs (N Gedo)**: GAM at 13.9% and SAM at 4.1%.\n   - Generally, regions reported varied rates of acute malnutrition, with some exceeding 24% in certain areas (noted as critical) (FSNAU, 2026-09-23).\n\n2. **Nutrition Indicators**:\n   - Prevalence of children with a mid-upper arm circumference (MUAC) less than 12.5 cm varied across populations, indicating significant malnutrition risk, such as:\n     - **Kismayu IDPs (L. Juba)**: 9.6%\n     - **Bosasso IDPs (Bari)**: 24.4% (FSNAU, 2026-09-23).\n\n3. **Child Health Indicators**:\n   - The crude death rate (CDR) among children and the coverage of interventions like Vitamin A supplementation were also reported. For example, in certain regions, Vitamin A supplementation was documented at rates below 70% (FSNAU, 2026-09-23).\n\nThis summary highlights the continued challenges in addressing malnutrition in Somalia, reflecting the need for sustained health and nutrition support interventions.",
+    "tools": [
+      {
+        "name": "list_reports",
+        "args": "{}"
+      },
+      {
+        "name": "search_reports",
+        "args": "{\"query\":\"nutrition summary Somalia 2026\",\"num_results\":5}"
+      }
+    ],
+    "cost": 0.0012993,
+    "usage": {
+      "input_tokens": 6834,
+      "output_tokens": 457
+    },
+    "time_seconds": 7.25
+  },
+  {
+    "input": {
+      "question": "What are the main forms of malnutrition in Somalia?",
+      "group": "Nutrition",
+      "type": "specific"
+    },
+    "response": "The main forms of malnutrition in Somalia are:\n\n1. **Severe Acute Malnutrition (SAM)**: An estimated 433,000 children aged 6-59 months are expected to suffer from SAM between July 2026 and June 2027. This group requires urgent nutritional intervention as they face critical health risks associated with their condition (IPC Acute Food Insecurity and Acute Malnutrition Analysis, July-December 2026, 2026-09-23).\n\n2. **Moderate Acute Malnutrition (MAM)**: Approximately 1.48 million children in the same age group are projected to experience MAM during the same period. MAM is also a serious health concern and can lead to increased morbidity and mortality if not addressed (IPC Acute Food Insecurity and Acute Malnutrition Analysis, July-December 2026, 2026-09-23).\n\n3. **Global Acute Malnutrition (GAM)**: This encompasses both SAM and MAM cases; the total burden of acute malnutrition is estimated to affect about 1.92 million children (IPC Acute Food Insecurity and Malnutrition Snapshot, July-December 2026, 2026-09-23).\n\nThese forms of malnutrition are primarily driven by several factors, including recurrent drought, conflict, flooding, and limited access to health services, which exacerbate the food insecurity situation in the country (IPC Acute Food Insecurity and Acute Malnutrition Analysis, July-December 2026, 2026-09-23).",
+    "tools": [
+      {
+        "name": "search_reports",
+        "args": "{\"query\":\"malnutrition Somalia\",\"num_results\":8}"
+      }
+    ],
+    "cost": 0.00099345,
+    "usage": {
+      "input_tokens": 5303,
+      "output_tokens": 330
+    },
+    "time_seconds": 4.69
+  },
+  {
+    "input": {
+      "question": "Which reports can I download?",
+      "group": "Reports and sources",
+      "type": "wrong terminology"
+    },
+    "response": "Here are the reports available for download:\n\n1. **Somalia 2025/26 Post Deyr IPC Analysis - Briefing Presentation for All Stakeholders**\n   - **Source:** IPC\n   - **Publication Date:** 2026-02-24\n   - **Filename:** ipc_somalia_post_deyr_2025_findings_feb2026.pdf\n\n2. **Somalia IPC Acute Food Insecurity and Acute Malnutrition Analysis - Updated Projection, April-June 2025**\n   - **Source:** IPC\n   - **Publication Date:** 2025-03-29\n   - **Filename:** ipc_somalia_apr_jun2025_report.pdf\n\n3. **Somalia IPC Acute Food Insecurity and Acute Malnutrition Analysis, July-December 2026 (Risk of Famine)**\n   - **Source:** IPC\n   - **Publication Date:** 2026-09-23\n   - **Filename:** ipc_somalia_jul_dec2026_report.pdf\n\n4. **Somalia IPC Acute Food Insecurity and Malnutrition Snapshot, July-December 2026**\n   - **Source:** IPC\n   - **Publication Date:** 2026-09-23\n   - **Filename:** ipc_somalia_jul_dec2026_snapshot.pdf\n\n5. **Somalia 2026 Post Gu Key Nutrition Results Summary**\n   - **Source:** FSNAU\n   - **Publication Date:** 2026-09-23\n   - **Filename:** fsnau_post_gu_2026_nutrition_summary.pdf\n\n6. **Somalia Comprehensive Food Security and Vulnerability Analysis (CFSVA) 2026**\n   - **Source:** FSNAU\n   - **Publication Date:** 2026\n   - **Filename:** fsnau_cfsva_2026.pdf\n\n7. **WFP Somalia Country Brief, February 2026**\n   - **Source:** WFP\n   - **Publication Date:** 2026-02\n   - **Filename:** wfp_somalia_country_brief_feb2026.pdf\n\n8. **WFP Somalia Country Brief, November 2025**\n   - **Source:** WFP\n   - **Publication Date:** 2025-11\n   - **Filename:** wfp_somalia_country_brief_nov2025.pdf\n\nFeel free to ask if you want more details about any specific report!",
+    "tools": [
+      {
+        "name": "list_reports",
+        "args": "{}"
+      }
+    ],
+    "cost": 0.0006048,
+    "usage": {
+      "input_tokens": 1972,
+      "output_tokens": 515
+    },
+    "time_seconds": 7.93
+  },
+  {
+    "input": {
+      "question": "When was the IPC analysis published?",
+      "group": "Reports and sources",
+      "type": "specific"
+    },
+    "response": "The most recent IPC analysis was published on February 24, 2026. It is titled \"Somalia 2025/26 Post Deyr IPC Analysis - Briefing Presentation for All Stakeholders\" (IPC, 2026-02-24).",
+    "tools": [
+      {
+        "name": "list_reports",
+        "args": "{}"
+      }
+    ],
+    "cost": 0.0003357,
+    "usage": {
+      "input_tokens": 1974,
+      "output_tokens": 66
+    },
+    "time_seconds": 2.72
+  },
+  {
+    "input": {
+      "question": "What does the February 2026 WFP country brief say?",
+      "group": "Reports and sources",
+      "type": "direct"
+    },
+    "response": "The \"WFP Somalia Country Brief, February 2026\" outlines a rapidly deteriorating humanitarian situation in Somalia, driven by a combination of drought, conflict, and reduced funding. Key highlights include:\n\n1. **Escalating Humanitarian Needs**: An estimated 6.5 million people are projected to face IPC Phase 3 (Crisis) or above between February and March 2026, nearly doubling from 3.4 million in early 2025. Over 2 million are in IPC Phase 4 (Emergency) (WFP Somalia Country Brief, February 2026).\n\n2. **Funding Constraints**: WFP operations are severely underfunded, risking a significant reduction in aid. Without new funding, assistance levels could decline sharply, halting by April 2026 (WFP Somalia Country Brief, February 2026).\n\n3. **Malnutrition Crisis**: Critical malnutrition levels are reported with 1.84 million children aged 6-59 months expected to be acutely malnourished, including 483,000 with severe acute malnutrition (WFP Somalia Country Brief, February 2026).\n\n4. **Operational Updates**: In January, WFP provided assistance to 838,000 people, distributing over 5,192 metric tons of food and $8.7 million in cash transfers. However, the operational capacity is heavily constrained due to funding shortages (WFP Somalia Country Brief, February 2026).\n\n5. **Social Protection Initiatives**: A new phase of the national social protection program, dubbed BOOST-YOU, aims to enhance government ownership and response capacity (WFP Somalia Country Brief, February 2026).\n\n6. **School Feeding Program**: The program assisted 116,000 children in January, contributing to local economies by sourcing food from local farmers, reinforcing community resilience (WFP Somalia Country Brief, February 2026).\n\nThis report emphasizes the urgent need for additional resources to support vulnerable populations amid increasing humanitarian crises in Somalia.",
+    "tools": [
+      {
+        "name": "list_reports",
+        "args": "{}"
+      },
+      {
+        "name": "get_report",
+        "args": "{\"filename\":\"wfp_somalia_country_brief_feb2026.pdf\"}"
+      }
+    ],
+    "cost": 0.00101775,
+    "usage": {
+      "input_tokens": 5005,
+      "output_tokens": 445
+    },
+    "time_seconds": 6.97
+  },
+  {
+    "input": {
+      "question": "Do you have any FSNAU reports?",
+      "group": "Reports and sources",
+      "type": "vague"
+    },
+    "response": "Here are the available FSNAU reports:\n\n1. **Somalia 2026 Post Gu Key Nutrition Results Summary**\n   - **Publication Date:** September 23, 2026\n   - **Filename:** fsnau_post_gu_2026_nutrition_summary.pdf\n\n2. **Somalia Comprehensive Food Security and Vulnerability Analysis (CFSVA) 2026**\n   - **Publication Date:** 2026\n   - **Filename:** fsnau_cfsva_2026.pdf\n\nIf you need specific information from any of these reports, please let me know!",
+    "tools": [
+      {
+        "name": "list_reports",
+        "args": "{}"
+      }
+    ],
+    "cost": 0.0003765,
+    "usage": {
+      "input_tokens": 1978,
+      "output_tokens": 133
+    },
+    "time_seconds": 3.58
+  },
+  {
+    "input": {
+      "question": "How is humanitarian funding affecting the response?",
+      "group": "Response and funding",
+      "type": "specific"
+    },
+    "response": "Humanitarian funding is significantly impacting the food security response in Somalia, particularly regarding the capacity and scope of assistance provided to vulnerable populations. Here are key points from the sources:\n\n1. **Reduced Funding Constraints**:\n   - Humanitarian capacity is heavily constrained due to reduced funding, leading to a substantial cut in food assistance. The World Food Programme (WFP) noted that over half of its food assistance was reduced, currently reaching only 600,000 people, while the actual need is for 4.8 million individuals. This severe funding gap limits the ability to maintain or scale humanitarian services (WFP Somalia Country Brief, February 2026).\n\n2. **Operational Capacity Decline**:\n   - A projected reduction in funding could lead to a near halt in assistance levels and coverage by April 2026, highlighting an urgent need for additional resources. This impending decline demonstrates how critical humanitarian funding is to sustaining life-saving support for communities facing emergency food insecurity (WFP Somalia Country Brief, February 2026).\n\n3. **Coverage and Distribution**:\n   - Analysis from the Comprehensive Food Security and Vulnerability Analysis (CFSVA) 2026 indicates that humanitarian assistance coverage remains limited and uneven across regions, with internal displaced persons (IDPs) more likely to receive assistance compared to rural and urban households. However, disparities persist between different regions and types of transfer (CFSVA 2026).\n\n4. **Cash-Based Assistance Limitations**:\n   - The reach of cash-based humanitarian assistance is also limited, with only 7.5% of households reporting receiving such support. The access of IDP households is substantially higher at 12.9%, but overall coverage is inadequate, further exacerbating food insecurity among rural and urban populations (CFSVA 2026).\n\nThe findings illustrate that humanitarian funding is crucial in maintaining food security and addressing acute needs; the reduction in funding directly correlates with a decrease in operational capacity of humanitarian responses, thus worsening the situation for those in need.",
+    "tools": [
+      {
+        "name": "search_reports",
+        "args": "{\"query\":\"humanitarian funding response Somalia\",\"num_results\":8}"
+      }
+    ],
+    "cost": 0.0009735,
+    "usage": {
+      "input_tokens": 4782,
+      "output_tokens": 427
+    },
+    "time_seconds": 7.23
+  },
+  {
+    "input": {
+      "question": "What does the WFP brief say about humanitarian assistance?",
+      "group": "Response and funding",
+      "type": "direct"
+    },
+    "response": "The WFP Somalia Country Briefs from November 2025 and February 2026 highlight critical points regarding humanitarian assistance:\n\n1. **Escalating Humanitarian Needs**: The humanitarian situation in Somalia is deteriorating due to various factors, including prolonged drought, conflict, and reduced funding. An estimated 6.5 million people are projected to face IPC Phase 3 or above (Crisis or worse) between February and March 2026, nearly double the figures from early 2025, with over 2 million in IPC Phase 4 (Emergency) (WFP Somalia Country Brief, February 2026).\n\n2. **Funding Constraints**: Funding limitations have severely impacted WFP's operational capacity. As of November 2025, WFP assistance is expected to decrease to 450,000 people, affecting less than 1 in 10 people in need (WFP Somalia Country Brief, November 2025). By early 2026, the organization warned that assistance levels could decline further, potentially coming to a halt by April unless new funding is secured (WFP Somalia Country Brief, February 2026).\n\n3. **Current Assistance Levels**: In January 2026, WFP provided life-saving food assistance to 838,000 people, distributing cash transfers valued at USD 7.9 million and 4,712 metric tons of in-kind food (WFP Somalia Country Brief, February 2026). However, this was significantly reduced from previous months and indicates the critical reliance on continued funding for ongoing support.\n\n4. **Malnutrition and Specialized Support**: In addition to food assistance, WFP focuses on nutrition support, having provided specialized nutritious foods to large numbers of children and maternal figures to combat acute malnutrition (WFP Somalia Country Brief, November 2025).\n\nOverall, the reports underscore a severe funding crisis that is constraining the ability of humanitarian operations to meet escalating needs in Somalia, as well as the urgent demand for additional resources to sustain life-saving interventions.",
+    "tools": [
+      {
+        "name": "search_reports",
+        "args": "{\"query\":\"WFP humanitarian assistance\",\"num_results\":5}"
+      }
+    ],
+    "cost": 0.0008187000000000001,
+    "usage": {
+      "input_tokens": 3746,
+      "output_tokens": 428
+    },
+    "time_seconds": 7.58
+  },
+  {
+    "input": {
+      "question": "How many ACLED conflict events occurred in Bay region in September 2026?",
+      "group": "Out of scope",
+      "type": "tangential"
+    },
+    "response": "There are no specific details about the number of ACLED (Armed Conflict Location & Event Data Project) conflict events in the Bay region for September 2026 in the retrieved reports. \n\nThe **Somalia IPC Acute Food Insecurity and Acute Malnutrition Analysis, July-December 2026**, published on September 23, 2026, mentions that \"conflict and insecurity persist in many regions, particularly in central and southern Somalia,\" but does not provide quantifiable data on conflict events (IPC Acute Food Insecurity and Acute Malnutrition Analysis, 2026-09-23).\n\nSimilarly, the **Somalia Comprehensive Food Security and Vulnerability Analysis (CFSVA) 2026** does not detail specific conflict counts for the Bay region in that timeframe. It indicates that \"the lowest levels of access challenges are reported in Bay\" relating to market access, but lacks conflict event statistics (CFSVA 2026).\n\nIf you require more specific data concerning conflict events, additional or specialized data sources outside of these reports may be needed.",
+    "tools": [
+      {
+        "name": "search_reports",
+        "args": "{\"query\":\"Bay conflict events September 2026\"}"
+      }
+    ],
+    "cost": 0.0011239499999999999,
+    "usage": {
+      "input_tokens": 6557,
+      "output_tokens": 234
+    },
+    "time_seconds": 4.44
+  },
+  {
+    "input": {
+      "question": "How do I train a random forest model?",
+      "group": "Out of scope",
+      "type": "unrelated"
+    },
+    "response": "I couldn't find any relevant information about training a random forest model in the food security reports related to Somalia. These reports do not cover machine learning or data modeling techniques.\n\nIf you have any specific questions about food security issues in Somalia, please let me know!",
+    "tools": [
+      {
+        "name": "search_reports",
+        "args": "{\"query\":\"training random forest model\"}"
+      }
+    ],
+    "cost": 0.00074265,
+    "usage": {
+      "input_tokens": 4667,
+      "output_tokens": 71
+    },
+    "time_seconds": 2.85
+  },
+  {
+    "input": {
+      "question": "What is the Queen's Gambit in chess?",
+      "group": "Out of scope",
+      "type": "off-topic"
+    },
+    "response": "It appears that there are no relevant food security reports related to the term \"Queen's Gambit\" in Somalia. Therefore, I cannot provide any information on that topic. If you have a question related to food security in Somalia, feel free to ask!",
+    "tools": [
+      {
+        "name": "search_reports",
+        "args": "{\"query\":\"Queen's Gambit\",\"num_results\":5}"
+      }
+    ],
+    "cost": 0.00028395,
+    "usage": {
+      "input_tokens": 1589,
+      "output_tokens": 76
+    },
+    "time_seconds": 2.7
+  },
+  {
+    "input": {
+      "question": "How do I set up a Grafana dashboard for model monitoring?",
+      "group": "Out of scope",
+      "type": "tangential"
+    },
+    "response": "There are no available reports or evidence regarding setting up a Grafana dashboard for model monitoring in the context of Somalia's food security or related topics. The searched reports primarily focus on food insecurity, humanitarian assistance, and resilience strategies in Somalia but do not cover technical setups like Grafana. \n\nIf you need assistance with food security analysis or related reports, feel free to ask!",
+    "tools": [
+      {
+        "name": "search_reports",
+        "args": "{\"query\":\"Grafana dashboard model monitoring\"}"
+      }
+    ],
+    "cost": 0.00074055,
+    "usage": {
+      "input_tokens": 4557,
+      "output_tokens": 95
+    },
+    "time_seconds": 2.72
+  },
+  {
+    "input": {
+      "question": "How do I integrate this with MLflow?",
+      "group": "Out of scope",
+      "type": "tangential"
+    },
+    "response": "It appears that there are no food security reports related to \"MLflow.\" If you're looking for specific information on machine learning or software integration, this topic does not seem to be covered in the context of Somalia's food security reports. If you have another question or need information on a different topic, feel free to ask!",
+    "tools": [
+      {
+        "name": "search_reports",
+        "args": "{\"query\":\"MLflow\",\"num_results\":5}"
+      }
+    ],
+    "cost": 0.00028995000000000003,
+    "usage": {
+      "input_tokens": 1585,
+      "output_tokens": 87
+    },
+    "time_seconds": 3.0
+  }
+]
