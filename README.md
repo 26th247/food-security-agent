@@ -89,6 +89,33 @@ uv run python evals/run_evals.py
 
 A generated dataset is in `evals/evals_run_2026-12-06.json`.
 
+### Synthetic questions
+
+Generated from 121 usable report pages, 177 questions with reference answers.
+
+```bash
+# generate questions and reference answers
+uv run python evals/generate_synthetic.py
+
+# run the agent on every generated question
+uv run python evals/run_evals_synthetic.py
+
+# three judges: correctness, instruction following, trajectory
+uv run python evals/run_judges_synthetic.py --data evals/evals_run_2026-12-06_synthetic.json
+
+# explore good and bad cases
+uv run streamlit run evals/explore_synthetic.py
+```
+
+- `evals/synthetic.py` - PDF page loading, generator prompt, structured output, parallel map
+- `evals/generate_synthetic.py` - writes `evals/questions_generated.csv`
+- `evals/run_evals_synthetic.py` - parallel agent runs, saves `_synthetic.json`
+- `evals/synthetic_judges.py` - correctness, instruction, and trajectory judges
+- `evals/run_judges_synthetic.py` - saves `_synthetic_judged.json`
+- `evals/explore_synthetic.py` - Streamlit explorer with judge filters
+
+Current counts: correctness 128 good / 49 bad, instruction 156 / 21, trajectory 170 / 7. These judges are exploratory and not aligned with human labels yet.
+
 ## Notebooks
 
 - `notebooks/01-setup.ipynb` - smoke test that confirms your environment works
