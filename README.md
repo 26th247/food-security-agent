@@ -170,6 +170,14 @@ uv run python evals/run_evals.py
 
 A generated dataset is in `evals/evals_run_2026-12-06.json`.
 
+Manual evaluation status:
+
+- 27/27 questions labeled by hand.
+- Judge agreement: 78% accuracy, 67% recall and 29% precision on the bad class. There are only 3 human-bad cases, so precision is noisy.
+- Labels: `evals/evals_run_2026-12-06_results.json`.
+- Judge comparison: `evals/evals_run_2026-12-06_results_judged.csv`.
+- These runs were made before the 3000/1500 retrieval change. Rerun for a like-for-like comparison.
+
 ### Synthetic questions
 
 Generated from 121 usable report pages, 177 questions with reference answers.
